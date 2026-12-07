@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- The pinpad is on USB host; the Elgin TEF Hub owns the connection and permission. -->
+  <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+
+  <!-- Android 11+: lets the app see and open the Elgin TEF Hub. -->
+  <queries>
+    <package android:name="com.elgin.tefhub" />
+  </queries>
+</manifest>

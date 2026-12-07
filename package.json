@@ -1,0 +1,83 @@
+{
+  "name": "@maistechtecnologia/expo-elgin-tef",
+  "version": "0.1.0",
+  "description": "Card payments (TEF) for Expo on Android through the Elgin TEF Hub and a pinpad",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "tsc -p .",
+    "lint": "eslint src/",
+    "test": "jest",
+    "prepare": "tsc -p .",
+    "typecheck": "tsc --noEmit -p .",
+    "prepublishOnly": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "elgin",
+    "tef",
+    "sitef",
+    "pinpad",
+    "payments",
+    "card",
+    "pos",
+    "gertec",
+    "android"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maistechtecnologia/expo-elgin-tef.git"
+  },
+  "bugs": {
+    "url": "https://github.com/maistechtecnologia/expo-elgin-tef/issues"
+  },
+  "author": "MaisTech Tecnologia (https://github.com/maistechtecnologia)",
+  "license": "MIT",
+  "homepage": "https://github.com/maistechtecnologia/expo-elgin-tef#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@react-native/jest-preset": "0.88.1",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.3.0",
+    "babel-preset-expo": "~58.0.22",
+    "eslint": "~9.39.4",
+    "eslint-config-universe": "^16.1.2",
+    "expo": "^58.0.21",
+    "jest": "^30.0.0",
+    "jest-expo": "~58.0.13",
+    "prettier": "^3.0.0",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "typescript": "~6.0.3"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "roots": [
+      "<rootDir>/src"
+    ]
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "build",
+    "src",
+    "!src/__tests__",
+    "android/build.gradle",
+    "android/src/main",
+    "expo-module.config.json",
+    "README.md",
+    "README.pt-BR.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ]
+}
